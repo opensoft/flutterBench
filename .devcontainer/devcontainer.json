@@ -4,6 +4,7 @@
     "postAttachCommand": "bash \"${containerWorkspaceFolder}/scripts/ensure-latest-vscode-extension.sh\" --background",
     "dockerComposeFile": "docker-compose.yml",
     "service": "flutter-bench",
+    "overrideCommand": false,
     "shutdownAction": "stopCompose",
     "customizations": {
         "vscode": {
